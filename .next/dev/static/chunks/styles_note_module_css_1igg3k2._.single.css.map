@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/styles/note.module.css"],"sourcesContent":[".noteCard {\n  position: relative;\n  background: var(--surface);\n  border: 1px solid var(--border-warm);\n  border-radius: 0.375rem;\n  padding: 1rem 1rem 1rem 2rem;\n  box-shadow: var(--shadow-tray);\n}\n\n.clip {\n  position: absolute;\n  top: -0.35rem;\n  left: 0.75rem;\n  width: 1.25rem;\n  height: 1.5rem;\n}\n\n.clip::before {\n  content: \"\";\n  position: absolute;\n  top: 0.4rem;\n  left: 0.15rem;\n  width: 0.95rem;\n  height: 0.95rem;\n  border: 2px solid rgba(216, 163, 92, 0.7);\n  border-radius: 50% 50% 0 0;\n  border-bottom: none;\n}\n\n.clip::after {\n  content: \"\";\n  position: absolute;\n  bottom: 0;\n  left: 50%;\n  transform: translateX(-50%);\n  width: 2px;\n  height: 0.5rem;\n  background: rgba(216, 163, 92, 0.6);\n}\n\n.noteText {\n  overflow-wrap: anywhere;\n  word-break: break-word;\n}"],"names":[],"mappings":"AAAA;;;;;;;;;AASA;;;;;;;;AAQA;;;;;;;;;;;;AAYA;;;;;;;;;;;AAWA"}}]
+}

@@ -1,0 +1,107 @@
+.overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  overflow: hidden;
+  border-radius: inherit;
+}
+
+.undeveloped {
+  position: absolute;
+  inset: 0;
+  background: #0a0806;
+  z-index: 3;
+}
+
+.undevelopedPulse {
+  position: absolute;
+  inset: 0;
+  border: 2px solid rgba(200, 85, 61, 0.35);
+  border-radius: inherit;
+  animation: borderPulse 2.4s ease-in-out infinite;
+}
+
+@keyframes borderPulse {
+  0%,
+  100% {
+    border-color: rgba(200, 85, 61, 0.2);
+    box-shadow: inset 0 0 12px rgba(200, 85, 61, 0.05);
+  }
+  50% {
+    border-color: rgba(200, 85, 61, 0.5);
+    box-shadow: inset 0 0 20px rgba(200, 85, 61, 0.12);
+  }
+}
+
+.revealLayer {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  opacity: 0;
+  filter: blur(12px);
+  will-change: opacity, filter;
+  overflow: hidden;
+}
+
+.revealActive {
+  animation: developReveal 1.35s ease-out forwards;
+}
+
+.amberWash {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  background: rgba(200, 85, 61, 0.4);
+  pointer-events: none;
+  opacity: 0;
+}
+
+.washActive {
+  animation: amberWashFade 1.35s ease-out forwards;
+}
+
+@keyframes developReveal {
+  0% {
+    opacity: 0;
+    filter: blur(12px);
+  }
+  100% {
+    opacity: 1;
+    filter: blur(0);
+  }
+}
+
+@keyframes amberWashFade {
+  0% {
+    opacity: 0.4;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .revealActive {
+    animation: developFadeOnly 0.35s ease-out forwards;
+    filter: none;
+  }
+
+  .washActive {
+    animation: none;
+    opacity: 0;
+  }
+
+  .undevelopedPulse {
+    animation: none;
+    border-color: rgba(200, 85, 61, 0.35);
+  }
+
+  @keyframes developFadeOnly {
+    0% {
+      opacity: 0;
+    }
+    100% {
+      opacity: 1;
+    }
+  }
+}

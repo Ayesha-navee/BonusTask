@@ -1,0 +1,44 @@
+.noteCard {
+  position: relative;
+  background: var(--surface);
+  border: 1px solid var(--border-warm);
+  border-radius: 0.375rem;
+  padding: 1rem 1rem 1rem 2rem;
+  box-shadow: var(--shadow-tray);
+}
+
+.clip {
+  position: absolute;
+  top: -0.35rem;
+  left: 0.75rem;
+  width: 1.25rem;
+  height: 1.5rem;
+}
+
+.clip::before {
+  content: "";
+  position: absolute;
+  top: 0.4rem;
+  left: 0.15rem;
+  width: 0.95rem;
+  height: 0.95rem;
+  border: 2px solid rgba(216, 163, 92, 0.7);
+  border-radius: 50% 50% 0 0;
+  border-bottom: none;
+}
+
+.clip::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 0.5rem;
+  background: rgba(216, 163, 92, 0.6);
+}
+
+.noteText {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}

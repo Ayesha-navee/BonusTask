@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/styles/vignette.module.css"],"sourcesContent":[".vignette {\n  position: fixed;\n  inset: 0;\n  pointer-events: none;\n  z-index: 40;\n  background: radial-gradient(\n    ellipse at center,\n    transparent 40%,\n    rgba(10, 6, 4, 0.55) 100%\n  );\n}\n\n:global(.light) .vignette {\n  background: radial-gradient(\n    ellipse at center,\n    transparent 55%,\n    rgba(42, 32, 24, 0.08) 100%\n  );\n}\n"],"names":[],"mappings":"AAAA;;;;;;;;AAYA"}}]
+}

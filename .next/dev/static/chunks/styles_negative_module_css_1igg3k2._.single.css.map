@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/styles/negative.module.css"],"sourcesContent":[".negativeCard {\n  position: relative;\n  background: var(--surface);\n  border: 1px solid var(--border-warm);\n  border-radius: 0.5rem;\n  box-shadow: var(--shadow-tray);\n  padding: 1rem 1rem 1rem 1.75rem;\n}\n\n.sprocketEdge {\n  position: absolute;\n  left: 0;\n  top: 0.75rem;\n  bottom: 0.75rem;\n  width: 0.75rem;\n  display: flex;\n  flex-direction: column;\n  justify-content: space-evenly;\n  align-items: center;\n  gap: 0.35rem;\n  pointer-events: none;\n}\n\n.sprocketHole {\n  width: 0.35rem;\n  height: 0.55rem;\n  border-radius: 1px;\n  background: var(--bg);\n  border: 1px solid rgba(216, 163, 92, 0.12);\n  opacity: 0.7;\n}\n\n.textarea {\n  width: 100%;\n  min-height: 7rem;\n  resize: vertical;\n  background: transparent;\n  color: var(--text-primary);\n  font-family: var(--font-inter), system-ui, sans-serif;\n  font-size: 0.9375rem;\n  line-height: 1.6;\n  border: none;\n  outline: none;\n}\n\n.textarea::placeholder {\n  color: var(--text-muted);\n  opacity: 0.75;\n}\n\n.textarea:focus {\n  outline: none;\n}\n"],"names":[],"mappings":"AAAA;;;;;;;;;AASA;;;;;;;;;;;;;;AAcA;;;;;;;;;AASA;;;;;;;;;;;;;AAaA;;;;;AAKA"}}]
+}

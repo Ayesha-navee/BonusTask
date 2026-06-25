@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/styles/clothespin.module.css"],"sourcesContent":[".thumbnailWrap {\n  position: relative;\n  flex-shrink: 0;\n  width: 4.5rem;\n  height: 4.5rem;\n  transform-origin: top center;\n}\n\n@media (min-width: 481px) {\n  .thumbnailWrap {\n    width: 5.5rem;\n    height: 5.5rem;\n  }\n}\n\n.pegIcon {\n  position: absolute;\n  top: -0.6rem;\n  left: 50%;\n  transform: translateX(-50%);\n  width: 0.5rem;\n  height: 0.75rem;\n  z-index: 2;\n}\n\n.pegIcon::before {\n  content: \"\";\n  position: absolute;\n  top: 0.15rem;\n  left: 0;\n  width: 0.5rem;\n  height: 0.35rem;\n  background: rgba(216, 163, 92, 0.8);\n  border-radius: 1px;\n}\n\n.thumbImage {\n  position: relative;\n  width: 100%;\n  height: 100%;\n  min-height: 4.5rem;\n  border: 2px solid rgba(245, 237, 227, 0.85);\n  border-radius: 1px;\n  overflow: hidden;\n  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);\n}\n\n@media (prefers-reduced-motion: reduce) {\n  .thumbnailWrap {\n    transform: none !important;\n  }\n}"],"names":[],"mappings":"AAAA;;;;;;;;AAQA;EACE;;;;;;AAMF;;;;;;;;;;AAUA;;;;;;;;;;;AAWA;;;;;;;;;;;AAWA;EACE"}}]
+}

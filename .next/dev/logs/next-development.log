@@ -1,0 +1,41 @@
+{"timestamp":"00:00:02.426","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:03.255","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:00:09.087","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:00:10.831","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:00:11.255","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:00:38.947","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:05:07.587","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:05:10.929","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:05:12.071","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:05:20.144","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:06:27.532","source":"Server","level":"LOG","message":"✓ Compiled in 759ms"}
+{"timestamp":"00:09:52.907","source":"Server","level":"LOG","message":"✓ Compiled in 92ms"}
+{"timestamp":"00:10:08.283","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:11:08.544","source":"Server","level":"LOG","message":"✓ Compiled in 202ms"}
+{"timestamp":"00:11:18.523","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:15:50.733","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:16:19.269","source":"Server","level":"LOG","message":"✓ Compiled in 84ms"}
+{"timestamp":"00:18:13.578","source":"Server","level":"LOG","message":"✓ Compiled in 67ms"}
+{"timestamp":"00:20:27.693","source":"Server","level":"LOG","message":"✓ Compiled in 87ms"}
+{"timestamp":"00:20:27.711","source":"Server","level":"WARN","message":"⚠ Fast Refresh had to perform a full reload when ./components/ThemeProvider.js changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload"}
+{"timestamp":"00:20:28.298","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:20:44.539","source":"Server","level":"LOG","message":"✓ Compiled in 105ms"}
+{"timestamp":"00:20:44.751","source":"Server","level":"WARN","message":"⚠ Fast Refresh had to perform a full reload when ./components/ThemeProvider.js changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload"}
+{"timestamp":"00:20:45.065","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:21:03.928","source":"Server","level":"LOG","message":"✓ Compiled in 69ms"}
+{"timestamp":"00:21:11.159","source":"Server","level":"LOG","message":"✓ Compiled in 128ms"}
+{"timestamp":"00:21:24.673","source":"Server","level":"LOG","message":"✓ Compiled in 102ms"}
+{"timestamp":"00:21:27.133","source":"Server","level":"LOG","message":"✓ Compiled in 390ms"}
+{"timestamp":"00:21:53.588","source":"Server","level":"LOG","message":"✓ Compiled in 151ms"}
+{"timestamp":"00:21:54.462","source":"Browser","level":"ERROR","message":"unhandledRejection: Error: No link element found for chunk /_next/static/chunks/styles_193tbhw._.css"}
+{"timestamp":"00:22:16.897","source":"Server","level":"ERROR","message":"[browser] \"\\u001b[31m⨯ unhandledRejection: Error: No link element found for chunk /_next/static/chunks/styles_193tbhw._.css\\u001b[39m\\n\\u001b[31m    at new Promise (<anonymous>)\\u001b[39m\""}
+{"timestamp":"00:22:16.898","source":"Browser","level":"ERROR","message":"\u001b[31m⨯ unhandledRejection: Error: No link element found for chunk /_next/static/chunks/styles_193tbhw._.css\u001b[39m\n\u001b[31m    at new Promise (<anonymous>)\u001b[39m"}
+{"timestamp":"00:22:17.297","source":"Browser","level":"WARN","message":"Image with src \"https://picsum.photos/seed/darkroom-line-002/200/200\" was detected as the Largest Contentful Paint (LCP). Please add the `loading=\"eager\"` property if this image is above the fold.\nRead more: https://nextjs.org/docs/app/api-reference/components/image#loading"}
+{"timestamp":"00:22:17.349","source":"Server","level":"WARN","message":"[browser] \"\\u001b[33mImage with src \\\"https://picsum.photos/seed/darkroom-line-002/200/200\\\" was detected as the Largest Contentful Paint (LCP). Please add the `loading=\\\"eager\\\"` property if this image is above the fold.\\nRead more: https://nextjs.org/docs/app/api-reference/components/image#loading\\u001b[39m\""}
+{"timestamp":"00:22:17.350","source":"Browser","level":"WARN","message":"\u001b[33mImage with src \"https://picsum.photos/seed/darkroom-line-002/200/200\" was detected as the Largest Contentful Paint (LCP). Please add the `loading=\"eager\"` property if this image is above the fold.\nRead more: https://nextjs.org/docs/app/api-reference/components/image#loading\u001b[39m"}
+{"timestamp":"00:26:00.490","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:26:00.755","source":"Server","level":"WARN","message":"[browser] \"\\u001b[33mImage with src \\\"https://picsum.photos/seed/darkroom-line-002/200/200\\\" was detected as the Largest Contentful Paint (LCP). Please add the `loading=\\\"eager\\\"` property if this image is above the fold.\\nRead more: https://nextjs.org/docs/app/api-reference/components/image#loading\\u001b[39m\""}
+{"timestamp":"00:26:00.757","source":"Browser","level":"WARN","message":"\u001b[33mImage with src \"https://picsum.photos/seed/darkroom-line-002/200/200\" was detected as the Largest Contentful Paint (LCP). Please add the `loading=\"eager\"` property if this image is above the fold.\nRead more: https://nextjs.org/docs/app/api-reference/components/image#loading\u001b[39m"}
+{"timestamp":"00:26:00.757","source":"Browser","level":"WARN","message":"Image with src \"https://picsum.photos/seed/darkroom-line-002/200/200\" was detected as the Largest Contentful Paint (LCP). Please add the `loading=\"eager\"` property if this image is above the fold.\nRead more: https://nextjs.org/docs/app/api-reference/components/image#loading"}
+{"timestamp":"00:26:39.970","source":"Server","level":"LOG","message":"✓ Compiled in 101ms"}
+{"timestamp":"00:35:11.884","source":"Server","level":"LOG","message":"✓ Compiled in 76ms"}

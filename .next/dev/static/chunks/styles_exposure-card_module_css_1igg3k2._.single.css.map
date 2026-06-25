@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/styles/exposure-card.module.css"],"sourcesContent":[".photoFrame {\n  background: #f5ede3;\n  padding: 0.5rem 0.5rem 1.75rem;\n  border-radius: 2px;\n  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);\n}\n\n:global(.light) .photoFrame {\n  background: #ebe3d9;\n  box-shadow: 0 2px 6px rgba(42, 32, 24, 0.1);\n}\n\n.imageWrap {\n  position: relative;\n  width: 100%;\n  aspect-ratio: var(--aspect-ratio, 1);\n  overflow: hidden;\n  background: #0a0806;\n}\n\n.caption {\n  margin-top: 0.5rem;\n  font-family: var(--font-fraunces), Georgia, serif;\n  font-style: italic;\n  font-size: 0.75rem;\n  color: #5a4a3a;\n  overflow-wrap: anywhere;\n  line-height: 1.4;\n  padding: 0 0.15rem;\n}\n\n:global(.dark) .caption {\n  color: #8a7a6a;\n}\n"],"names":[],"mappings":"AAAA;;;;;;;AAOA;;;;;AAKA;;;;;;;;AAQA;;;;;;;;;;;AAWA"}}]
+}

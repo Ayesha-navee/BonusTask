@@ -1,0 +1,42 @@
+/* [project]/styles/exposure-actions.module.css [app-client] (css) */
+.exposure-actions-module__NmPIjG__bar {
+  flex-wrap: wrap;
+  gap: .35rem;
+  margin-top: .5rem;
+  padding: 0 .15rem;
+  display: flex;
+}
+
+.exposure-actions-module__NmPIjG__btn {
+  min-height: 2rem;
+  font-family: var(--font-inter), system-ui, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: #8a7a6a;
+  cursor: pointer;
+  background: none;
+  border: none;
+  border-radius: 2px;
+  padding: .25rem .5rem;
+  font-size: .625rem;
+  transition: color .15s;
+}
+
+.exposure-actions-module__NmPIjG__btn:hover {
+  color: #c8553d;
+}
+
+.exposure-actions-module__NmPIjG__btn:focus-visible {
+  outline-offset: 2px;
+  outline: 2px solid #d9a35c;
+}
+
+.light .exposure-actions-module__NmPIjG__btn {
+  color: #6a5a4a;
+}
+
+.light .exposure-actions-module__NmPIjG__btn:hover {
+  color: #b8472e;
+}
+
+/*# sourceMappingURL=styles_exposure-actions_module_css_1igg3k2._.single.css.map*/

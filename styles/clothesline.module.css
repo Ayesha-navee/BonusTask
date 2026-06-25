@@ -1,0 +1,75 @@
+.lineContainer {
+  position: relative;
+  width: 100%;
+  padding: 1.5rem 0 0.75rem;
+  overflow: hidden;
+}
+
+.scrollTrack {
+  display: flex;
+  gap: 1.25rem;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 2.5rem 1rem 1rem;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(216, 163, 92, 0.3) transparent;
+}
+
+.scrollTrack::-webkit-scrollbar {
+  height: 4px;
+}
+
+.scrollTrack::-webkit-scrollbar-thumb {
+  background: rgba(216, 163, 92, 0.3);
+  border-radius: 2px;
+}
+
+/*
+ * Compact variant — used when TheLine renders inside Header's right-hand
+ * slot at lg+. The full scrollTrack reserves 2.5rem of top padding to
+ * leave room for the SVG clothesline curve drawn above the thumbnails;
+ * compact mode never renders that SVG (see TheLine.js), so it needs its
+ * own minimal padding instead of inheriting space for a curve that isn't
+ * there. Height is capped to fit inside a standard header row without
+ * growing it.
+ */
+.scrollTrackCompact {
+  gap: 0.5rem;
+  padding: 0;
+  height: 2.5rem;
+  align-items: center;
+}
+
+.scrollTrackCompact::-webkit-scrollbar {
+  height: 3px;
+}
+
+.clothesline {
+  position: absolute;
+  top: 1.75rem;
+  left: 0;
+  right: 0;
+  height: 40px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.clotheslinePath {
+  stroke: rgba(216, 163, 92, 0.45);
+  stroke-width: 1.5;
+  fill: none;
+}
+
+.peg {
+  fill: rgba(216, 163, 92, 0.7);
+}
+
+:global(.light) .clotheslinePath {
+  stroke: rgba(184, 71, 46, 0.35);
+}
+
+:global(.light) .peg {
+  fill: rgba(184, 71, 46, 0.5);
+}

@@ -1,0 +1,56 @@
+/* [project]/styles/negative.module.css [app-client] (css) */
+.negative-module__QvOroq__negativeCard {
+  background: var(--surface);
+  border: 1px solid var(--border-warm);
+  box-shadow: var(--shadow-tray);
+  border-radius: .5rem;
+  padding: 1rem 1rem 1rem 1.75rem;
+  position: relative;
+}
+
+.negative-module__QvOroq__sprocketEdge {
+  pointer-events: none;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: .35rem;
+  width: .75rem;
+  display: flex;
+  position: absolute;
+  top: .75rem;
+  bottom: .75rem;
+  left: 0;
+}
+
+.negative-module__QvOroq__sprocketHole {
+  background: var(--bg);
+  opacity: .7;
+  border: 1px solid #d8a35c1f;
+  border-radius: 1px;
+  width: .35rem;
+  height: .55rem;
+}
+
+.negative-module__QvOroq__textarea {
+  resize: vertical;
+  width: 100%;
+  min-height: 7rem;
+  color: var(--text-primary);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  background: none;
+  border: none;
+  outline: none;
+  font-size: .9375rem;
+  line-height: 1.6;
+}
+
+.negative-module__QvOroq__textarea::placeholder {
+  color: var(--text-muted);
+  opacity: .75;
+}
+
+.negative-module__QvOroq__textarea:focus {
+  outline: none;
+}
+
+/*# sourceMappingURL=styles_negative_module_css_1igg3k2._.single.css.map*/

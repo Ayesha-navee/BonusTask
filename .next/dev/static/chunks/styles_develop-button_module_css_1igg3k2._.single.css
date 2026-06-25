@@ -1,0 +1,45 @@
+/* [project]/styles/develop-button.module.css [app-client] (css) */
+.develop-button-module__tU_cja__button {
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.develop-button-module__tU_cja__ripple {
+  pointer-events: none;
+  background: #f0e8dd59;
+  border-radius: 50%;
+  animation: .6s ease-out forwards develop-button-module__tU_cja__rippleExpand;
+  position: absolute;
+  transform: scale(0);
+}
+
+@keyframes develop-button-module__tU_cja__rippleExpand {
+  to {
+    opacity: 0;
+    transform: scale(4);
+  }
+}
+
+.develop-button-module__tU_cja__glow {
+  transition: box-shadow .2s;
+  box-shadow: 0 0 #c8553d80, 0 4px 16px #c8553d40;
+}
+
+.develop-button-module__tU_cja__glow:hover {
+  box-shadow: 0 0 0 3px #c8553d33, 0 6px 24px #c8553d59;
+}
+
+.develop-button-module__tU_cja__glow:active {
+  box-shadow: 0 0 0 6px #c8553d26, 0 2px 12px #c8553d4d;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .develop-button-module__tU_cja__ripple {
+    animation: none;
+    display: none;
+  }
+}
+
+/*# sourceMappingURL=styles_develop-button_module_css_1igg3k2._.single.css.map*/

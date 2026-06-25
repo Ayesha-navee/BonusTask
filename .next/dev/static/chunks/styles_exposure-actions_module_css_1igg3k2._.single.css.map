@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/styles/exposure-actions.module.css"],"sourcesContent":[".bar {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 0.35rem;\n  margin-top: 0.5rem;\n  padding: 0 0.15rem;\n}\n\n.btn {\n  min-height: 2rem;\n  padding: 0.25rem 0.5rem;\n  font-family: var(--font-inter), system-ui, sans-serif;\n  font-size: 0.625rem;\n  text-transform: uppercase;\n  letter-spacing: 0.04em;\n  color: #8a7a6a;\n  background: transparent;\n  border: none;\n  border-radius: 2px;\n  cursor: pointer;\n  transition: color 0.15s;\n}\n\n.btn:hover {\n  color: #c8553d;\n}\n\n.btn:focus-visible {\n  outline: 2px solid #d9a35c;\n  outline-offset: 2px;\n}\n\n:global(.light) .btn {\n  color: #6a5a4a;\n}\n\n:global(.light) .btn:hover {\n  color: #b8472e;\n}"],"names":[],"mappings":"AAAA;;;;;;;;AAQA;;;;;;;;;;;;;;;AAeA;;;;AAIA;;;;;AAKA;;;;AAIA"}}]
+}

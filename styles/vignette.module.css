@@ -1,0 +1,19 @@
+.vignette {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 40;
+  background: radial-gradient(
+    ellipse at center,
+    transparent 40%,
+    rgba(10, 6, 4, 0.55) 100%
+  );
+}
+
+:global(.light) .vignette {
+  background: radial-gradient(
+    ellipse at center,
+    transparent 55%,
+    rgba(42, 32, 24, 0.08) 100%
+  );
+}

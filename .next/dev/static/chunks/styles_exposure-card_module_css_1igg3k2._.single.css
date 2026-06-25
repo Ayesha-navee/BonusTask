@@ -1,0 +1,37 @@
+/* [project]/styles/exposure-card.module.css [app-client] (css) */
+.exposure-card-module__QMBwcG__photoFrame {
+  background: #f5ede3;
+  border-radius: 2px;
+  padding: .5rem .5rem 1.75rem;
+  box-shadow: 0 2px 8px #0003;
+}
+
+.light .exposure-card-module__QMBwcG__photoFrame {
+  background: #ebe3d9;
+  box-shadow: 0 2px 6px #2a20181a;
+}
+
+.exposure-card-module__QMBwcG__imageWrap {
+  width: 100%;
+  aspect-ratio: var(--aspect-ratio, 1);
+  background: #0a0806;
+  position: relative;
+  overflow: hidden;
+}
+
+.exposure-card-module__QMBwcG__caption {
+  font-family: var(--font-fraunces), Georgia, serif;
+  color: #5a4a3a;
+  overflow-wrap: anywhere;
+  margin-top: .5rem;
+  padding: 0 .15rem;
+  font-size: .75rem;
+  font-style: italic;
+  line-height: 1.4;
+}
+
+.dark .exposure-card-module__QMBwcG__caption {
+  color: #8a7a6a;
+}
+
+/*# sourceMappingURL=styles_exposure-card_module_css_1igg3k2._.single.css.map*/

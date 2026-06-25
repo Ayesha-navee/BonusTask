@@ -1,0 +1,47 @@
+/* [project]/styles/note.module.css [app-client] (css) */
+.note-module__-K2zZq__noteCard {
+  background: var(--surface);
+  border: 1px solid var(--border-warm);
+  box-shadow: var(--shadow-tray);
+  border-radius: .375rem;
+  padding: 1rem 1rem 1rem 2rem;
+  position: relative;
+}
+
+.note-module__-K2zZq__clip {
+  width: 1.25rem;
+  height: 1.5rem;
+  position: absolute;
+  top: -.35rem;
+  left: .75rem;
+}
+
+.note-module__-K2zZq__clip:before {
+  content: "";
+  border: 2px solid #d8a35cb3;
+  border-bottom: none;
+  border-radius: 50% 50% 0 0;
+  width: .95rem;
+  height: .95rem;
+  position: absolute;
+  top: .4rem;
+  left: .15rem;
+}
+
+.note-module__-K2zZq__clip:after {
+  content: "";
+  background: #d8a35c99;
+  width: 2px;
+  height: .5rem;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.note-module__-K2zZq__noteText {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/*# sourceMappingURL=styles_note_module_css_1igg3k2._.single.css.map*/

@@ -1,0 +1,68 @@
+/* [project]/styles/clothesline.module.css [app-client] (css) */
+.clothesline-module__HAgIAG__lineContainer {
+  width: 100%;
+  padding: 1.5rem 0 .75rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.clothesline-module__HAgIAG__scrollTrack {
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: #d8a35c4d transparent;
+  gap: 1.25rem;
+  padding: 2.5rem 1rem 1rem;
+  display: flex;
+  overflow: auto hidden;
+}
+
+.clothesline-module__HAgIAG__scrollTrack::-webkit-scrollbar {
+  height: 4px;
+}
+
+.clothesline-module__HAgIAG__scrollTrack::-webkit-scrollbar-thumb {
+  background: #d8a35c4d;
+  border-radius: 2px;
+}
+
+.clothesline-module__HAgIAG__scrollTrackCompact {
+  align-items: center;
+  gap: .5rem;
+  height: 2.5rem;
+  padding: 0;
+}
+
+.clothesline-module__HAgIAG__scrollTrackCompact::-webkit-scrollbar {
+  height: 3px;
+}
+
+.clothesline-module__HAgIAG__clothesline {
+  pointer-events: none;
+  z-index: 1;
+  height: 40px;
+  position: absolute;
+  top: 1.75rem;
+  left: 0;
+  right: 0;
+}
+
+.clothesline-module__HAgIAG__clotheslinePath {
+  stroke: #d8a35c73;
+  stroke-width: 1.5px;
+  fill: none;
+}
+
+.clothesline-module__HAgIAG__peg {
+  fill: #d8a35cb3;
+}
+
+.light .clothesline-module__HAgIAG__clotheslinePath {
+  stroke: #b8472e59;
+}
+
+.light .clothesline-module__HAgIAG__peg {
+  fill: #b8472e80;
+}
+
+/*# sourceMappingURL=styles_clothesline_module_css_1igg3k2._.single.css.map*/

@@ -1,0 +1,52 @@
+.thumbnailWrap {
+  position: relative;
+  flex-shrink: 0;
+  width: 4.5rem;
+  height: 4.5rem;
+  transform-origin: top center;
+}
+
+@media (min-width: 481px) {
+  .thumbnailWrap {
+    width: 5.5rem;
+    height: 5.5rem;
+  }
+}
+
+.pegIcon {
+  position: absolute;
+  top: -0.6rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0.5rem;
+  height: 0.75rem;
+  z-index: 2;
+}
+
+.pegIcon::before {
+  content: "";
+  position: absolute;
+  top: 0.15rem;
+  left: 0;
+  width: 0.5rem;
+  height: 0.35rem;
+  background: rgba(216, 163, 92, 0.8);
+  border-radius: 1px;
+}
+
+.thumbImage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 4.5rem;
+  border: 2px solid rgba(245, 237, 227, 0.85);
+  border-radius: 1px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .thumbnailWrap {
+    transform: none !important;
+  }
+}
