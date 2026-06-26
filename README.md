@@ -1,188 +1,108 @@
-# The Darkroom
+# Lumora — AI Image & Video Generator
 
-An original AI image and video generation web app built around the metaphor of an analog photography darkroom — not another violet-gradient "AI tool" dashboard.
+Lumora is a production-quality AI Image and Video Generator web application. It features a merged-design concept inspired by the UI patterns of industry-leading generation tools, providing a cohesive, minimalist, and responsive user experience.
 
-## Concept
+---
 
-Most AI generation products share the same visual language: cool dark backgrounds, purple-to-blue gradients, neon accents, and a sterile SaaS layout. **The Darkroom** deliberately rejects that template.
+## Merged-Design Rationale
 
-The entire experience is framed as a warm, dim developing room:
+Lumora integrates distinct design elements from leading AI interfaces into a single harmonious canvas:
+1. **Left Icon-Rail (Krea)**: A fixed vertical toolbar for workspace switches (Generate, Brush, Enhance, Video, Library). This preserves horizontal workspace and provides clean mode transitions.
+2. **Top Model Bar (Higgsfield)**: Keeps model selection and credits remaining visible and centralized.
+3. **Right Settings Panel (OpenArt)**: Collapsible sidebar structure housing parameters (Format, Styles, Seeds, Steps) in collapsible sections.
+4. **Large Centered Canvas (Magnific)**: Gives center stage to the active artwork, with subtle styling shadows and hover actions.
 
-- **Writing a prompt** = loading and exposing film
-- **Generating** = developing in a chemical bath — images resolve from black into clarity
-- **Past generations** = prints clipped to a drying line, not flat thumbnail strips
-- **The palette** = safelight amber-red and warm charcoal-brown, not cool gray or violet
+---
 
-This metaphor isn't decoration layered on a generic UI — it drives naming, motion, texture, and layout. The signature **developing reveal** (opacity + blur-to-sharp + fading amber wash) is the centerpiece interaction: results emerge one at a time like wet prints, not pop in with a spinner.
-
-A **lights on** toggle switches to a softer daylight editing room while keeping the same amber accent thread — framed as a literal light switch, not a generic sun/moon icon.
-
-## Setup
+## Project Structure
 
 ```bash
+/app
+  ├── api/                # Mock APIs (Develop, Assist, Drying Line)
+  ├── globals.css         # Custom tokens, global easing transitions, custom scrollbars
+  └── layout.js           # Document structure, metadata, Inter font loader
+  └── page.js             # Master state orchestrator (drawing canvas, comparison slider, history)
+/components
+  ├── theme/
+  │     ├── ThemeProvider.jsx   # Next.js App Router context theme switcher
+  │     └── ThemeToggle.jsx     # Animated Sun/Moon theme toggle button
+  ├── layout/
+  │     ├── IconRail.jsx        # Left navigation side rail & mobile/tablet alternatives
+  │     ├── TopBar.jsx          # Header with model dropdown and credits
+  │     ├── SettingsPanel.jsx   # Right 340px parameter panel (collapsible)
+  │     └── PromptBar.jsx       # Bottom sticky auto-growing textarea and CTAs
+  ├── canvas/
+  │     ├── EmptyState.jsx      # Minimal SVG prompt instruction helper
+  │     ├── ResultViewer.jsx    # Centered generation viewer and batch thumbnails
+  │     ├── ImageActions.jsx    # Download, upscale, variation, and delete overlays
+  │     └── LoadingShimmer.jsx  # Pulsing skeleton corresponding to selected aspect ratio
+  ├── settings/
+  │     ├── AspectRatioSelector.jsx # Ratio buttons with responsive format icons
+  │     ├── StylePresetRow.jsx      # Horizontal scrollable visual style chips
+  │     └── AdvancedSettings.jsx    # Random seed, steps, and guidance sliders
+  └── ui/
+        ├── Button.jsx          # Reusable action triggers (scale animations)
+        ├── Chip.jsx            # Selection tokens (default, selectable, active)
+        ├── Dropdown.jsx        # Pill-shaped custom selector dropdown
+        ├── Slider.jsx          # Range selector with dynamic track fills
+        ├── Toggle.jsx          # Boolean switch indicator
+        ├── Tooltip.jsx         # Accessibility descriptive tooltips
+        └── Avatar.jsx          # User dropdown panel profile button
+/lib
+  ├── api.js              # Fetch wrappers for endpoints
+  ├── theme.js            # Sync helpers for localStorage class theme switches
+  └── utils.js            # Format and math helpers
+/styles
+  └── shimmer.module.css  # CSS Module animation for generation shimmer
+```
+
+---
+
+## Design Decisions & Color Mapping
+
+Lumora implements a tailored 5-step cream-to-forest-green ramp (`--ramp-50` to `--ramp-900`) representing a vintage darkroom reimagined for high-tech generation:
+- **Light Mode (`:root`)**: Warm cream background (`#FAF8EC` and `#F4F1D7`) with deep forest green text (`#33432A`). This prevents stark whites and offers a soft print-making feeling.
+- **Dark Mode (`.dark`)**: Deep forest-black background (`#1A2117` and `#212B1C`) with tan (`#C7B292`) and sage (`#9BB585`) text elements. Sage is mapped to the accent color, offering high contrast and legibility without introducing unrelated colors.
+- **Theme Easing**: A global `200ms ease-in-out` transition is applied to `background-color`, `color`, and `border-color` to provide fluid theme switches. Non-layout changes avoid any layout reflow jank.
+
+---
+
+## How to Run
+
+### Install Dependencies
+```bash
 npm install
+```
+
+### Run Local Development Server
+```bash
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
-
-No environment variables are required — the app uses mock API routes with placeholder media.
-
-## Folder & Component Structure
-
-```
-app/
-  api/develop/route.js   — POST mock generation with simulated latency
-  api/line/route.js      — GET static clothesline history
-  layout.js              — fonts (Fraunces + Inter), theme bootstrap script
-  page.js                — main darkroom workspace (client)
-  globals.css            — theme tokens, light/dark CSS variables
-
-components/
-  Header.js              — wordmark, safelight indicator, theme toggle
-  ThemeToggle.js         — literal light-switch, persists to localStorage
-  ThemeProvider.js       — theme context + system preference fallback
-  NegativeInput.js       — prompt textarea in film-holder styling
-  ModeToggle.js          — Photo / Motion segmented control
-  DevelopButton.js       — primary CTA with ripple animation
-  ControlDial.js         — knob-styled select (count, ratio, model)
-  CollapsibleTray.js     — accordion for advanced style presets
-  TheLine.js             — clothesline history strip container
-  ClothespinThumbnail.js — single tilted thumbnail on the line
-  ExposuresGrid.js       — responsive results grid
-  ExposureCard.js        — photo-border card + caption (memoized)
-  DevelopingOverlay.js   — undeveloped film + reveal animation layer
-  NoteCard.js            — clipped index-card prompt detail
-  EmptyTray.js           — inviting empty state
-  Tag.js                 — model/type pill badge
-
-lib/
-  api.js                 — centralized fetch wrappers (develop, fetchLine)
-  theme.js               — localStorage + system theme helpers
-  utils.js               — deterministic rotation hash, caption helper
-
-styles/                  — CSS Modules for effects Tailwind can't express
-  grain.module.css       — tiled SVG film grain overlay
-  vignette.module.css    — enclosed-room edge darkening
-  developing-reveal.module.css — keyframe develop animation + reduced motion
-  clothesline.module.css — curved SVG line + scroll track
-  negative.module.css    — sprocket-hole decorative border
-  develop-button.module.css — chemical ripple on click
-  exposure-card.module.css  — Polaroid-style photo frame
-  clothespin.module.css  — peg + tilted thumbnail
-  note.module.css        — index card clip styling
-
-tailwind.config.js       — warm darkroom palette as theme tokens
+### Build Production Bundle
+```bash
+npm run build
 ```
 
-**Rationale:** Tailwind handles layout, spacing, and responsive grids. CSS Modules own the art-directed effects — grain texture, developing keyframes, clothesline curve, sprocket holes, and inner tray shadows — because these need pseudo-elements and multi-step animations that don't belong in utility classes.
+---
 
-## API Contract
+## How to Extend
 
-### `POST /api/develop`
+### 1. Adding a new tool to the Icon Rail
+1. Open [IconRail.jsx](file:///c:/Users/Administrator/OneDrive/Desktop/BonusTask/components/layout/IconRail.jsx).
+2. Add your new tool to the `tools` array inside the component:
+   ```javascript
+   { id: "new-tool", label: "Custom Tool", icon: Wrench, tooltip: "Open Wrench Tools" }
+   ```
+3. Open [page.js](file:///c:/Users/Administrator/OneDrive/Desktop/BonusTask/app/page.js) and add a handler for `"new-tool"` inside the canvas renderer block in the layout:
+   ```javascript
+   {activeTool === "new-tool" && <YourNewToolComponent />}
+   ```
 
-**Request body:**
-
-```json
-{
-  "prompt": "misty pier at dawn",
-  "type": "image",
-  "count": 2,
-  "aspectRatio": "16:9",
-  "model": "safelight-v1"
-}
-```
-
-| Field | Type | Required | Notes |
-|-------|------|----------|-------|
-| `prompt` | string | yes | Rejected with 400 if empty |
-| `type` | `"image"` \| `"video"` | no | Default `"image"` |
-| `count` | number | no | 1–4, default 1 |
-| `aspectRatio` | string | no | `1:1`, `4:3`, `3:4`, `16:9`, `9:16` |
-| `model` | string | no | `safelight-v1`, `amber-process`, `darkroom-xl` |
-
-**Success response (200):**
-
-```json
-{
-  "success": true,
-  "data": [
-    {
-      "id": "uuid",
-      "type": "image",
-      "url": "https://picsum.photos/seed/.../512/512",
-      "thumbnailUrl": "https://picsum.photos/seed/.../512/512",
-      "prompt": "misty pier at dawn",
-      "model": "safelight-v1",
-      "aspectRatio": "16:9",
-      "createdAt": "2026-06-25T12:00:00.000Z"
-    }
-  ]
-}
-```
-
-**Error responses:**
-
-```json
-{ "success": false, "error": "Prompt is required — load some film first." }
-```
-
-Status codes: `400` (validation), `500` (internal).
-
-Simulated latency: 1.5–3 seconds per request.
-
-### `GET /api/line`
-
-**Success response (200):**
-
-```json
-{
-  "success": true,
-  "data": [
-    {
-      "id": "line-001-misty-pier",
-      "type": "image",
-      "prompt": "misty pier at dawn, amber fog",
-      "thumbnailUrl": "https://picsum.photos/seed/darkroom-line-001/200/200",
-      "rotation": -2
-    }
-  ]
-}
-```
-
-`rotation` is deterministic per `id` (between -4° and 4°) so clothesline tilt stays consistent across reloads.
-
-## Design Decisions
-
-### Palette
-
-Warm charcoal-brown (`#1A1410`–`#211A14`) grounds the UI in a physical darkroom. Safelight amber-red (`#C8553D` / `#B8472E`) is the primary action color — historically, darkrooms use red safelights so photographers can work without exposing paper. Muted gold (`#D9A35C`) handles highlights and borders. Text is warm off-white (`#F0E8DD`), never pure white, to avoid harsh contrast against the brown base.
-
-### CSS Modules + Tailwind
-
-Tailwind excels at responsive layout (`grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4`) and consistent spacing. The developing reveal needs chained keyframes (opacity, `filter: blur()`, amber overlay fade) and `prefers-reduced-motion` fallbacks — that's CSS Module territory. Same for the SVG grain tile, vignette pseudo-layer, and sprocket-hole decorative border.
-
-### Dark / Light modes
-
-Both modes share the amber accent as the connecting thread. Dark mode is the default experience (the darkroom only works dark). Light mode is a desaturated "daylight editing room" (`#F5EDE3` background, charcoal text). User preference is stored in `localStorage`; system `prefers-color-scheme` is the fallback when no override exists.
-
-### Accessibility
-
-- Developing animation respects `prefers-reduced-motion` (opacity fade only)
-- Clothesline rotation disabled under reduced motion
-- Warm amber focus rings instead of default blue
-- Icon-only controls have `aria-label`s
-- Body text contrast: `#F0E8DD` on `#1A1410` ≈ 11.5:1 (WCAG AAA)
-
-## Known Limitations
-
-- **No real AI generation** — `/api/develop` returns seeded [picsum.photos](https://picsum.photos) placeholders after artificial delay
-- **Video is a static placeholder** — returns a public sample MP4 + thumbnail; real video generation is out of scope
-- **No persistence or auth** — history on The Line is static seed data plus in-session additions; nothing is saved to a database
-- **Style presets are UI-only** — selecting a preset does not affect the mock API response
-
-## Tech Stack
-
-- Next.js (App Router) + JavaScript
-- Tailwind CSS v4 + CSS Modules
-- `next/image` for all raster images
+### 2. Adding a new Aspect Ratio Option
+1. Open [AspectRatioSelector.jsx](file:///c:/Users/Administrator/OneDrive/Desktop/BonusTask/components/settings/AspectRatioSelector.jsx).
+2. Insert your ratio option into the `RATIOS` array:
+   ```javascript
+   { value: "21:9", label: "21:9 UltraWide", icon: Monitor }
+   ```
+3. Update the quick cycle aspect ratio list in [page.js](file:///c:/Users/Administrator/OneDrive/Desktop/BonusTask/app/page.js#L182-186) to include the new ratio.

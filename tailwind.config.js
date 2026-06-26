@@ -1,47 +1,40 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: [
-    "./app/**/*.{js,jsx}",
-    "./components/**/*.{js,jsx}",
+    "./app/**/*.{js,ts,jsx,tsx,mdx}",
+    "./components/**/*.{js,ts,jsx,tsx,mdx}",
   ],
   darkMode: "class",
   theme: {
     extend: {
       colors: {
-        darkroom: {
-          bg: "#1A1410",
-          "bg-deep": "#211A14",
-          surface: "#2A2018",
+        // Shared ramp colors
+        ramp: {
+          50: "var(--ramp-50)",
+          200: "var(--ramp-200)",
+          400: "var(--ramp-400)",
+          600: "var(--ramp-600)",
+          900: "var(--ramp-900)",
         },
-        safelight: {
-          DEFAULT: "#C8553D",
-          warm: "#B8472E",
+        // Mapped theme tokens
+        base: "var(--bg-base)",
+        surface: "var(--bg-surface)",
+        elevated: "var(--bg-elevated)",
+        sidebar: "var(--bg-sidebar)",
+        subtle: "var(--border-subtle)",
+        default: "var(--border-default)",
+        primary: "var(--text-primary)",
+        secondary: "var(--text-secondary)",
+        muted: "var(--text-muted)",
+        accent: {
+          DEFAULT: "var(--accent)",
+          hover: "var(--accent-hover)",
+          contrast: "var(--accent-contrast)",
         },
-        amber: {
-          accent: "#D9A35C",
-        },
-        cream: {
-          text: "#F0E8DD",
-          border: "#F5EDE3",
-          day: "#F5EDE3",
-        },
-        muted: {
-          warm: "#8A7A6A",
-        },
-        charcoal: {
-          day: "#2A2018",
-        },
+        "canvas-bg": "var(--canvas-bg)",
       },
       fontFamily: {
-        serif: ["var(--font-fraunces)", "Georgia", "serif"],
         sans: ["var(--font-inter)", "system-ui", "sans-serif"],
-      },
-      borderColor: {
-        warm: "rgba(216, 163, 92, 0.15)",
-      },
-      boxShadow: {
-        tray: "inset 0 2px 8px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(216, 163, 92, 0.06)",
-        "tray-light": "inset 0 2px 6px rgba(42, 32, 24, 0.08), inset 0 1px 0 rgba(216, 163, 92, 0.12)",
       },
     },
   },

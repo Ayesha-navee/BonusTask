@@ -472,10 +472,6 @@
 @layer components;
 
 @layer utilities {
-  .pointer-events-none {
-    pointer-events: none;
-  }
-
   .visible {
     visibility: visible;
   }
@@ -532,10 +528,6 @@
     top: 0;
   }
 
-  .top-1\/2 {
-    top: 50%;
-  }
-
   .top-2 {
     top: calc(var(--spacing) * 2);
   }
@@ -558,10 +550,6 @@
 
   .bottom-0\.5 {
     bottom: calc(var(--spacing) * .5);
-  }
-
-  .left-2 {
-    left: calc(var(--spacing) * 2);
   }
 
   .z-1 {
@@ -682,10 +670,6 @@
     height: var(--spacing);
   }
 
-  .h-2 {
-    height: calc(var(--spacing) * 2);
-  }
-
   .h-2\.5 {
     height: calc(var(--spacing) * 2.5);
   }
@@ -736,10 +720,6 @@
 
   .min-h-screen {
     min-height: 100vh;
-  }
-
-  .w-2 {
-    width: calc(var(--spacing) * 2);
   }
 
   .w-2\.5 {
@@ -817,11 +797,6 @@
 
   .translate-x-5 {
     --tw-translate-x: calc(var(--spacing) * 5);
-    translate: var(--tw-translate-x) var(--tw-translate-y);
-  }
-
-  .-translate-y-1\/2 {
-    --tw-translate-y: calc(calc(1 / 2 * 100%) * -1);
     translate: var(--tw-translate-x) var(--tw-translate-y);
   }
 
@@ -964,11 +939,6 @@
   .border-amber-accent\/40 {
     border-color: #d9a35c66;
     border-color: lab(71.1069% 14.92 44.5294 / .4);
-  }
-
-  .border-amber-accent\/50 {
-    border-color: #d9a35c80;
-    border-color: lab(71.1069% 14.92 44.5294 / .5);
   }
 
   .border-safelight {

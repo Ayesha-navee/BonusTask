@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Administrator/OneDrive/Desktop/BonusTask/styles/shimmer.module.css"],"sourcesContent":[".shimmer {\n  background: linear-gradient(\n    90deg,\n    var(--bg-surface) 25%,\n    var(--bg-elevated) 37%,\n    var(--bg-surface) 63%\n  );\n  background-size: 400% 100%;\n  animation: shimmer 1.4s ease infinite;\n}\n\n@keyframes shimmer {\n  0% {\n    background-position: 100% 50%;\n  }\n  100% {\n    background-position: 0% 50%;\n  }\n}\n"],"names":[],"mappings":"AAAA;;;;;;AAWA"}}]
+}

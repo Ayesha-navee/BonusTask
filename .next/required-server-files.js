@@ -113,7 +113,7 @@ self.__SERVER_FILES_MANIFEST={
         "transform": "lodash/{{member}}"
       }
     },
-    "outputFileTracingRoot": "C:\\Users\\Administrator\\OneDrive\\Desktop\\BonusTask_Tarum",
+    "outputFileTracingRoot": "C:\\Users\\Administrator\\OneDrive\\Desktop\\BonusTask",
     "cacheComponents": false,
     "cacheLife": {
       "default": {
@@ -313,11 +313,11 @@ self.__SERVER_FILES_MANIFEST={
     "bundlePagesRouterDependencies": false,
     "configFileName": "next.config.mjs",
     "turbopack": {
-      "root": "C:\\Users\\Administrator\\OneDrive\\Desktop\\BonusTask_Tarum"
+      "root": "C:\\Users\\Administrator\\OneDrive\\Desktop\\BonusTask"
     },
     "distDirRoot": ".next"
   },
-  "appDir": "C:\\Users\\Administrator\\OneDrive\\Desktop\\BonusTask_Tarum",
+  "appDir": "C:\\Users\\Administrator\\OneDrive\\Desktop\\BonusTask",
   "relativeAppDir": "",
   "files": [
     ".next\\package.json",

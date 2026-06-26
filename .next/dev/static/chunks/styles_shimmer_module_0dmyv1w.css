@@ -1,0 +1,21 @@
+/* [project]/styles/shimmer.module.css [app-client] (css) */
+.shimmer-module__X4UH8q__shimmer {
+  background: linear-gradient(90deg,
+    var(--bg-surface) 25%,
+    var(--bg-elevated) 37%,
+    var(--bg-surface) 63%);
+  background-size: 400% 100%;
+  animation: 1.4s infinite shimmer-module__X4UH8q__shimmer;
+}
+
+@keyframes shimmer-module__X4UH8q__shimmer {
+  0% {
+    background-position: 100%;
+  }
+
+  100% {
+    background-position: 0%;
+  }
+}
+
+/*# sourceMappingURL=styles_shimmer_module_0dmyv1w.css.map*/

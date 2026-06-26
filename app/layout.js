@@ -1,12 +1,6 @@
-import { Fraunces, Inter } from "next/font/google";
-import { ThemeProvider } from "@/components/ThemeProvider";
+import { Inter } from "next/font/google";
+import { ThemeProvider } from "@/components/theme/ThemeProvider";
 import "./globals.css";
-
-const fraunces = Fraunces({
-  variable: "--font-fraunces",
-  subsets: ["latin"],
-  display: "swap",
-});
 
 const inter = Inter({
   variable: "--font-inter",
@@ -15,16 +9,15 @@ const inter = Inter({
 });
 
 export const metadata = {
-  title: "The Darkroom — AI Image & Video Generation",
-  description:
-    "An analog darkroom reimagined for AI generation. Expose film, develop exposures, hang them on the line.",
+  title: "Lumora — AI Image Generator",
+  description: "A production-quality AI Image and Video Generator web application combining state-of-the-art models and minimal design.",
 };
 
 export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
-      className={`${fraunces.variable} ${inter.variable} h-full`}
+      className={`${inter.variable} h-full`}
       suppressHydrationWarning
     >
       <head>
@@ -34,7 +27,7 @@ export default function RootLayout({ children }) {
           }}
         />
       </head>
-      <body className="min-h-full flex flex-col font-sans antialiased bg-darkroom-bg text-cream-text">
+      <body className="min-h-full flex flex-col font-sans antialiased bg-base text-primary">
         <ThemeProvider>{children}</ThemeProvider>
       </body>
     </html>

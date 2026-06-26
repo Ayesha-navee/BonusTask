@@ -1,34 +1,55 @@
 @import "tailwindcss";
 @config "../tailwind.config.js";
 
-/* Darkroom (default) */
-:root,
+:root {
+  /* Brand ramp (shared, theme-independent) */
+  --ramp-50: #F4F1D7;
+  /* cream */
+  --ramp-200: #C7B292;
+  /* tan */
+  --ramp-400: #9BB585;
+  /* sage */
+  --ramp-600: #5A7350;
+  /* mid green */
+  --ramp-900: #33432A;
+  /* deep forest */
+
+  /* LIGHT THEME */
+  --bg-base: #FAF8EC;
+  /* lighter than ramp-50, keeps cream from feeling heavy as a full bg */
+  --bg-surface: var(--ramp-50);
+  --bg-elevated: #FFFFFF;
+  --bg-sidebar: var(--ramp-50);
+  --border-subtle: #E5DFC4;
+  --border-default: var(--ramp-200);
+  --text-primary: var(--ramp-900);
+  --text-secondary: #5C6650;
+  --text-muted: #8A8470;
+  --accent: var(--ramp-600);
+  --accent-hover: #4C6243;
+  --accent-contrast: #FFFFFF;
+  --canvas-bg: var(--ramp-50);
+}
+
+[data-theme='dark'],
 .dark {
-  --bg: #1a1410;
-  --bg-deep: #211a14;
-  --surface: #2a2018;
-  --text-primary: #f0e8dd;
-  --text-muted: #8a7a6a;
-  --border-warm: rgba(216, 163, 92, 0.15);
-  --shadow-tray: inset 0 2px 8px rgba(0, 0, 0, 0.35),
-    inset 0 1px 0 rgba(216, 163, 92, 0.06);
-}
-
-/* Lights on — daylight editing room */
-.light {
-  --bg: #f5ede3;
-  --bg-deep: #ebe3d9;
-  --surface: #ffffff;
-  --text-primary: #2a2018;
-  --text-muted: #6a5a4a;
-  --border-warm: rgba(184, 71, 46, 0.18);
-  --shadow-tray: inset 0 2px 6px rgba(42, 32, 24, 0.08),
-    inset 0 1px 0 rgba(216, 163, 92, 0.12);
-}
-
-@theme inline {
-  --font-sans: var(--font-inter), system-ui, sans-serif;
-  --font-serif: var(--font-fraunces), Georgia, serif;
+  /* DARK THEME — same ramp, inverted roles */
+  --bg-base: #1A2117;
+  /* near-black derived from ramp-900, not pure black */
+  --bg-surface: #212B1C;
+  --bg-elevated: #28331F;
+  --bg-sidebar: #1A2117;
+  --border-subtle: #34402A;
+  --border-default: #3D4A31;
+  --text-primary: var(--ramp-50);
+  --text-secondary: #C7B292;
+  /* tan as secondary text reads warm on dark green */
+  --text-muted: #8C9479;
+  --accent: var(--ramp-400);
+  /* sage pops on dark, mid-green would recede */
+  --accent-hover: #AFC79A;
+  --accent-contrast: #1A2117;
+  --canvas-bg: #161C13;
 }
 
 *,
@@ -37,82 +58,89 @@
   box-sizing: border-box;
 }
 
-html {
-  overflow-x: hidden;
-}
-
+html,
 body {
-  background-color: var(--bg);
-  color: var(--text-primary);
-  overflow-x: hidden;
-}
-
-/* Light mode utility overrides */
-.light .bg-darkroom-bg {
-  background-color: var(--bg);
-}
-
-.light .bg-darkroom-surface {
-  background-color: var(--surface);
-}
-
-.light .text-cream-text {
-  color: var(--text-primary);
-}
-
-.light .text-muted-warm {
-  color: var(--text-muted);
-}
-
-.light .border-warm {
-  border-color: var(--border-warm);
-}
-
-.light .shadow-tray {
-  box-shadow: var(--shadow-tray);
-}
-
-.light .bg-darkroom-bg\/80 {
-  background-color: rgba(245, 237, 227, 0.9);
-}
-
-.light .bg-darkroom-bg\/95 {
-  background-color: rgba(245, 237, 227, 0.95);
-}
-
-.light .bg-darkroom-surface\/50 {
-  background-color: rgba(255, 255, 255, 0.7);
-}
-
-.light .bg-darkroom-surface\/60 {
-  background-color: rgba(255, 255, 255, 0.85);
-}
-
-/* Focus rings — warm amber, not default blue */
-:focus-visible {
-  outline: none;
-}
-
-.sr-only {
-  position: absolute;
-  width: 1px;
-  height: 1px;
+  height: 100%;
+  margin: 0;
   padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border-width: 0;
+  overflow-x: hidden;
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+}
+
+/* Theme switch: 200ms ease-in-out transition on background-color, color, border-color */
+body,
+header,
+aside,
+main,
+section,
+div,
+button,
+input,
+textarea,
+select,
+span,
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+a {
+  transition: background-color 200ms ease-in-out, color 200ms ease-in-out, border-color 200ms ease-in-out, box-shadow 200ms ease-in-out;
+}
+
+/* Focus ring using --accent */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Custom minimal scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-base);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-default);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
 }
 
 @media (prefers-reduced-motion: reduce) {
 
+  body,
+  header,
+  aside,
+  main,
+  section,
+  div,
+  button,
+  input,
+  textarea,
+  select,
+  span,
+  p,
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  a,
   *,
   *::before,
   *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important;
   }
 }
